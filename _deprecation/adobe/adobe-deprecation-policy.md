@@ -1,0 +1,689 @@
+---
+api_specs:
+- filename: adobe-acrobat-sign-v6-openapi.yml
+  format: yaml
+  label: Adobe Acrobat Sign API
+  slug: adobe-acrobat-sign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-acrobat-sign-v6-openapi.yml
+- filename: adobe-analytics-2-0-openapi.yml
+  format: yaml
+  label: Adobe Analytics API
+  slug: adobe-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-analytics-2-0-openapi.yml
+- filename: adobe-firefly-openapi.yml
+  format: yaml
+  label: Adobe Firefly API
+  slug: adobe-firefly-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-firefly-openapi.yml
+- filename: adobe-aep-catalog-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform API
+  slug: adobe-experience-platform-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-catalog-openapi.yml
+- filename: adobe-commerce-admin-openapi.yml
+  format: yaml
+  label: Adobe Commerce API
+  slug: adobe-commerce-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-commerce-admin-openapi.yml
+- filename: adobe-marketo-lead-database-openapi.yml
+  format: yaml
+  label: Adobe Marketo Engage API
+  slug: adobe-marketo-engage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-marketo-lead-database-openapi.yml
+- filename: adobe-io-events-openapi.yml
+  format: yaml
+  label: Adobe I/O Events API
+  slug: adobe-io-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-io-events-openapi.yml
+- filename: adobe-aem-sites-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager API
+  slug: adobe-experience-manager-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-sites-openapi.yml
+- filename: adobe-accessibility-auto-tag-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Accessibility Auto-Tag API
+  slug: adobe-accessibility-auto-tag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-accessibility-auto-tag-api-openapi.yml
+- filename: adobe-assets-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Assets API
+  slug: adobe-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-assets-api-openapi.yml
+- filename: adobe-combine-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Combine PDF API
+  slug: adobe-combine-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-combine-pdf-api-openapi.yml
+- filename: adobe-compress-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Compress PDF API
+  slug: adobe-compress-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-compress-pdf-api-openapi.yml
+- filename: adobe-create-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Create PDF API
+  slug: adobe-create-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-create-pdf-api-openapi.yml
+- filename: adobe-delete-pages-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Delete Pages API
+  slug: adobe-delete-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-delete-pages-api-openapi.yml
+- filename: adobe-document-generation-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Document Generation API
+  slug: adobe-document-generation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-document-generation-api-openapi.yml
+- filename: adobe-export-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Export PDF API
+  slug: adobe-export-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-export-pdf-api-openapi.yml
+- filename: adobe-extract-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Extract PDF API
+  slug: adobe-extract-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-extract-pdf-api-openapi.yml
+- filename: adobe-insert-pages-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Insert Pages API
+  slug: adobe-insert-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-insert-pages-api-openapi.yml
+- filename: adobe-jobs-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Jobs API
+  slug: adobe-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-jobs-api-openapi.yml
+- filename: adobe-linearize-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Linearize PDF API
+  slug: adobe-linearize-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-linearize-pdf-api-openapi.yml
+- filename: adobe-ocr-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services OCR API
+  slug: adobe-ocr-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-ocr-api-openapi.yml
+- filename: adobe-pdf-properties-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services PDF Properties API
+  slug: adobe-pdf-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-pdf-properties-api-openapi.yml
+- filename: adobe-protect-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Protect PDF API
+  slug: adobe-protect-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-protect-pdf-api-openapi.yml
+- filename: adobe-remove-protection-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Remove Protection API
+  slug: adobe-remove-protection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-remove-protection-api-openapi.yml
+- filename: adobe-reorder-pages-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Reorder Pages API
+  slug: adobe-reorder-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-reorder-pages-api-openapi.yml
+- filename: adobe-replace-pages-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Replace Pages API
+  slug: adobe-replace-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-replace-pages-api-openapi.yml
+- filename: adobe-rotate-pages-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Rotate Pages API
+  slug: adobe-rotate-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-rotate-pages-api-openapi.yml
+- filename: adobe-split-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Services Split PDF API
+  slug: adobe-split-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-split-pdf-api-openapi.yml
+- filename: adobe-composites-api-openapi.yml
+  format: yaml
+  label: Adobe Composites API
+  slug: adobe-composites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-composites-api-openapi.yml
+- filename: adobe-export-pdf-form-data-api-openapi.yml
+  format: yaml
+  label: Adobe Export PDF Form Data API
+  slug: adobe-export-pdf-form-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-export-pdf-form-data-api-openapi.yml
+- filename: adobe-generate-token-api-openapi.yml
+  format: yaml
+  label: Adobe Generate Token API
+  slug: adobe-generate-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-generate-token-api-openapi.yml
+- filename: adobe-html-to-pdf-api-openapi.yml
+  format: yaml
+  label: Adobe Html to PDF API
+  slug: adobe-html-to-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-html-to-pdf-api-openapi.yml
+- filename: adobe-import-pdf-form-data-api-openapi.yml
+  format: yaml
+  label: Adobe Import PDF Form Data API
+  slug: adobe-import-pdf-form-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-import-pdf-form-data-api-openapi.yml
+- filename: adobe-library-service-api-openapi.yml
+  format: yaml
+  label: Adobe Library Service API
+  slug: adobe-library-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-library-service-api-openapi.yml
+- filename: adobe-library-service-bookmarks-api-openapi.yml
+  format: yaml
+  label: Adobe Library Service - Bookmarks API
+  slug: adobe-library-service-bookmarks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-library-service-bookmarks-api-openapi.yml
+- filename: adobe-library-service-public-api-openapi.yml
+  format: yaml
+  label: Adobe Library Service - Public API
+  slug: adobe-library-service-public-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-library-service-public-api-openapi.yml
+- filename: adobe-page-manipulation-api-openapi.yml
+  format: yaml
+  label: Adobe Page Manipulation API
+  slug: adobe-page-manipulation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-page-manipulation-api-openapi.yml
+- filename: adobe-pdf-accessibility-auto-tag-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Accessibility Auto-Tag API
+  slug: adobe-pdf-accessibility-auto-tag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-pdf-accessibility-auto-tag-api-openapi.yml
+- filename: adobe-pdf-accessibility-checker-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Accessibility Checker API
+  slug: adobe-pdf-accessibility-checker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-pdf-accessibility-checker-api-openapi.yml
+- filename: adobe-pdf-electronic-seal-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Electronic Seal API
+  slug: adobe-pdf-electronic-seal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-pdf-electronic-seal-api-openapi.yml
+- filename: adobe-pdf-to-images-api-openapi.yml
+  format: yaml
+  label: Adobe PDF To Images API
+  slug: adobe-pdf-to-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-pdf-to-images-api-openapi.yml
+- filename: adobe-pdf-to-markdown-api-openapi.yml
+  format: yaml
+  label: Adobe PDF To Markdown API
+  slug: adobe-pdf-to-markdown-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-pdf-to-markdown-api-openapi.yml
+- filename: adobe-pdf-watermark-api-openapi.yml
+  format: yaml
+  label: Adobe PDF Watermark API
+  slug: adobe-pdf-watermark-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-pdf-watermark-api-openapi.yml
+- filename: adobe-scenes-api-openapi.yml
+  format: yaml
+  label: Adobe Scenes API
+  slug: adobe-scenes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-scenes-api-openapi.yml
+- filename: adobe-spaces-api-openapi.yml
+  format: yaml
+  label: Adobe Spaces API
+  slug: adobe-spaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-spaces-api-openapi.yml
+- filename: adobe-spacesframeio-api-openapi.yml
+  format: yaml
+  label: Adobe Spaces Frame IO API
+  slug: adobe-spacesframeio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-spacesframeio-api-openapi.yml
+- filename: adobe-spacesnextframeio-api-openapi.yml
+  format: yaml
+  label: Adobe Spaces Next Frame IO API
+  slug: adobe-spacesnextframeio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-spacesnextframeio-api-openapi.yml
+- filename: adobe-spacesurl-api-openapi.yml
+  format: yaml
+  label: Adobe Spaces URL API
+  slug: adobe-spacesurl-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-spacesurl-api-openapi.yml
+- filename: adobe-analytics-1-4-openapi.yml
+  format: yaml
+  label: Adobe Analytics 1.4 API
+  slug: adobe-analytics-1-4-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-analytics-1-4-openapi.yml
+- filename: adobe-cloud-manager-openapi.yml
+  format: yaml
+  label: Adobe Cloud Manager API
+  slug: adobe-cloud-manager-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-cloud-manager-openapi.yml
+- filename: adobe-customer-journey-analytics-openapi.yml
+  format: yaml
+  label: Adobe Customer Journey Analytics API
+  slug: adobe-customer-journey-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-customer-journey-analytics-openapi.yml
+- filename: adobe-lightroom-openapi.yml
+  format: yaml
+  label: Adobe Lightroom API
+  slug: adobe-lightroom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-lightroom-openapi.yml
+- filename: adobe-commerce-customer-openapi.yml
+  format: yaml
+  label: Adobe Commerce Customer REST API
+  slug: adobe-commerce-customer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-commerce-customer-openapi.yml
+- filename: adobe-commerce-guest-openapi.yml
+  format: yaml
+  label: Adobe Commerce Guest REST API
+  slug: adobe-commerce-guest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-commerce-guest-openapi.yml
+- filename: adobe-commerce-cloud-service-openapi.yml
+  format: yaml
+  label: Adobe Commerce as a Cloud Service REST API
+  slug: adobe-commerce-cloud-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-commerce-cloud-service-openapi.yml
+- filename: adobe-target-admin-openapi.yml
+  format: yaml
+  label: Adobe Target Admin and Reporting API
+  slug: adobe-target-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-target-admin-openapi.yml
+- filename: adobe-target-delivery-openapi.yml
+  format: yaml
+  label: Adobe Target Delivery API
+  slug: adobe-target-delivery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-target-delivery-openapi.yml
+- filename: adobe-target-models-openapi.yml
+  format: yaml
+  label: Adobe Target Models API
+  slug: adobe-target-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-target-models-openapi.yml
+- filename: adobe-target-recommendations-openapi.yml
+  format: yaml
+  label: Adobe Target Recommendations API
+  slug: adobe-target-recommendations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-target-recommendations-openapi.yml
+- filename: adobe-photoshop-openapi.yml
+  format: yaml
+  label: Adobe Photoshop API
+  slug: adobe-photoshop-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-photoshop-openapi.yml
+- filename: adobe-photoshop-v2-openapi.yml
+  format: yaml
+  label: Adobe Photoshop v2 API
+  slug: adobe-photoshop-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-photoshop-v2-openapi.yml
+- filename: adobe-firefly-lightroom-openapi.yml
+  format: yaml
+  label: Adobe Firefly Services Lightroom API
+  slug: adobe-firefly-lightroom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-firefly-lightroom-openapi.yml
+- filename: adobe-express-openapi.yml
+  format: yaml
+  label: Adobe Express API
+  slug: adobe-express-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-express-openapi.yml
+- filename: adobe-indesign-openapi.yml
+  format: yaml
+  label: Adobe InDesign API
+  slug: adobe-indesign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-indesign-openapi.yml
+- filename: adobe-marketo-asset-openapi.yml
+  format: yaml
+  label: Adobe Marketo Engage Asset API
+  slug: adobe-marketo-asset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-marketo-asset-openapi.yml
+- filename: adobe-marketo-user-management-openapi.yml
+  format: yaml
+  label: Adobe Marketo Engage User Management API
+  slug: adobe-marketo-user-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-marketo-user-management-openapi.yml
+- filename: adobe-marketo-identity-openapi.yml
+  format: yaml
+  label: Adobe Marketo Engage Identity API
+  slug: adobe-marketo-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-marketo-identity-openapi.yml
+- filename: adobe-marketo-data-ingestion-openapi.yml
+  format: yaml
+  label: Adobe Marketo Engage Data Ingestion API
+  slug: adobe-marketo-data-ingestion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-marketo-data-ingestion-openapi.yml
+- filename: adobe-aem-assets-author-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Assets Author API
+  slug: adobe-aem-assets-author-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-assets-author-openapi.yml
+- filename: adobe-aem-assets-delivery-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Dynamic Media with OpenAPI
+  slug: adobe-aem-assets-delivery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-assets-delivery-openapi.yml
+- filename: adobe-aem-content-ai-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Content AI APIs
+  slug: adobe-aem-content-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-content-ai-openapi.yml
+- filename: adobe-aem-content-fragments-delivery-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager AEM Content Fragment Delivery with OpenAPI
+  slug: adobe-aem-content-fragments-delivery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-content-fragments-delivery-openapi.yml
+- filename: adobe-aem-folders-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Folders API
+  slug: adobe-aem-folders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-folders-openapi.yml
+- filename: adobe-aem-forms-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Forms API
+  slug: adobe-aem-forms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-forms-openapi.yml
+- filename: adobe-aem-content-fragments-visualization-templates-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Content Fragment Visualization Templates APIs
+  slug: adobe-aem-content-fragments-visualization-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-content-fragments-visualization-templates-openapi.yml
+- filename: adobe-aem-launches-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Launches for Content Fragments API
+  slug: adobe-aem-launches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-launches-openapi.yml
+- filename: adobe-aem-translation-openapi.yml
+  format: yaml
+  label: Adobe Experience Manager Translation Management API
+  slug: adobe-aem-translation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aem-translation-openapi.yml
+- filename: adobe-aep-access-control-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Access Control API
+  slug: adobe-aep-access-control-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-access-control-openapi.yml
+- filename: adobe-aep-ad-hoc-activation-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Ad Hoc Activation API
+  slug: adobe-aep-ad-hoc-activation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-ad-hoc-activation-openapi.yml
+- filename: adobe-aep-audit-query-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Audit Query API
+  slug: adobe-aep-audit-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-audit-query-openapi.yml
+- filename: adobe-aep-batch-ingestion-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Batch Ingestion API
+  slug: adobe-aep-batch-ingestion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-batch-ingestion-openapi.yml
+- filename: adobe-aep-data-access-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Data Access API
+  slug: adobe-aep-data-access-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-data-access-openapi.yml
+- filename: adobe-aep-data-distiller-auth-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Data Distiller Authorization API
+  slug: adobe-aep-data-distiller-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-data-distiller-auth-openapi.yml
+- filename: adobe-aep-data-hygiene-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Data Hygiene API
+  slug: adobe-aep-data-hygiene-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-data-hygiene-openapi.yml
+- filename: adobe-aep-data-prep-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Data Prep API
+  slug: adobe-aep-data-prep-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-data-prep-openapi.yml
+- filename: adobe-aep-dataset-service-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Dataset Service API
+  slug: adobe-aep-dataset-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-dataset-service-openapi.yml
+- filename: adobe-aep-destination-authoring-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Destination Authoring API
+  slug: adobe-aep-destination-authoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-destination-authoring-openapi.yml
+- filename: adobe-aep-destinations-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Flow Service API - Destinations
+  slug: adobe-aep-destinations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-destinations-openapi.yml
+- filename: adobe-aep-flow-service-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Flow Service API - Sources
+  slug: adobe-aep-flow-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-flow-service-openapi.yml
+- filename: adobe-aep-identity-service-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Identity Service API
+  slug: adobe-aep-identity-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-identity-service-openapi.yml
+- filename: adobe-aep-mtls-service-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform MTLS Service API
+  slug: adobe-aep-mtls-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-mtls-service-openapi.yml
+- filename: adobe-aep-observability-insights-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Observability Insights API
+  slug: adobe-aep-observability-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-observability-insights-openapi.yml
+- filename: adobe-aep-policy-service-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Policy Service API
+  slug: adobe-aep-policy-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-policy-service-openapi.yml
+- filename: adobe-aep-privacy-service-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Privacy Service API
+  slug: adobe-aep-privacy-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-privacy-service-openapi.yml
+- filename: adobe-aep-profile-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Real-time Customer Profile API
+  slug: adobe-aep-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-profile-openapi.yml
+- filename: adobe-aep-query-service-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Query Service API
+  slug: adobe-aep-query-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-query-service-openapi.yml
+- filename: adobe-aep-reactor-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Reactor API
+  slug: adobe-aep-reactor-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-reactor-openapi.yml
+- filename: adobe-aep-rtcdp-collaboration-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Real-Time CDP Collaboration API
+  slug: adobe-aep-rtcdp-collaboration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-rtcdp-collaboration-openapi.yml
+- filename: adobe-aep-sandbox-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Sandbox API
+  slug: adobe-aep-sandbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-sandbox-openapi.yml
+- filename: adobe-aep-schema-registry-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Schema Registry API
+  slug: adobe-aep-schema-registry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-schema-registry-openapi.yml
+- filename: adobe-aep-segmentation-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Segmentation Service API
+  slug: adobe-aep-segmentation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-segmentation-openapi.yml
+- filename: adobe-aep-sensei-machine-learning-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Sensei Machine Learning API
+  slug: adobe-aep-sensei-machine-learning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-sensei-machine-learning-openapi.yml
+- filename: adobe-aep-streaming-ingestion-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Streaming Ingestion API
+  slug: adobe-aep-streaming-ingestion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-streaming-ingestion-openapi.yml
+- filename: adobe-aep-unified-tags-openapi.yml
+  format: yaml
+  label: Adobe Experience Platform Unified Tags API
+  slug: adobe-aep-unified-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe/openapi/adobe-aep-unified-tags-openapi.yml
+claim_count: 5
+description: ''
+doc:
+  announcement_channels:
+  - channel: other
+    text: Notices will be updated from time to time here, and it is your sole responsibility to check for updates from time to time.
+  breaking_change_definition:
+    text: Major releases introduce backward-incompatible changes to the APIs and interfaces and start the EOL clock for all previous releases.
+  headers:
+    deprecation: null
+    sunset: null
+    text: null
+  minimum_notice:
+    period: 12-months
+    text: Adobe will use reasonably commercial efforts to provide 12-months’ notice of deprecation, unless extenuating circumstances prompt a shorter notice period.
+  support_window:
+    period: one year
+    text: The previous version of the API will be supported for one year after the release of a new version.
+  versioning_scheme:
+    text: 'The SDK has a version format of #.#.# (e.g. 1.1.0) where the numbers correspond to a major release, minor release, and patch/update (Major.Minor.Patch).'
+    value: Major.Minor.Patch
+layer: deprecation_policy
+layer_version: 0.1.0
+layout: deprecation
+method: harvested
+model: claude-haiku-5-5
+name: Adobe
+provenance_date: '2026-11-09'
+provider_name: Adobe
+provider_slug: adobe
+slug: adobe-deprecation-policy
+source_date: '2026-11-09'
+source_filename: adobe-deprecation-policy.yml
+source_heading: Deprecation Policy
+source_page: https://developer.adobe.com/document-services/docs/overview/pdf-services-api/policies
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\ndeprecation_policy: 0.1.0\nprovider: Adobe\naid: adobe\nurl: https://developer.adobe.com/document-services/docs/overview/pdf-services-api/policies\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\nminimum_notice:\n  period: 12-months\n  text: Adobe will use reasonably commercial efforts to provide 12-months’ notice of deprecation, unless extenuating\n    circumstances prompt a shorter notice period.\nsupport_window:\n  period: one year\n  text: The previous version of the API will be supported for one year after the release of a new version.\nannouncement_channels:\n- channel: other\n  text: Notices will be updated from time to time here, and it is your sole responsibility\
+  \ to check for updates\n    from time to time.\nheaders:\n  deprecation: null\n  sunset: null\n  text: null\nversioning_scheme:\n  value: Major.Minor.Patch\n  text: 'The SDK has a version format of #.#.# (e.g. 1.1.0) where the numbers correspond to a major release, minor\n    release, and patch/update (Major.Minor.Patch).'\nbreaking_change_definition:\n  text: Major releases introduce backward-incompatible changes to the APIs and interfaces and start the EOL clock\n    for all previous releases.\n"
+source_yaml_url: https://artifacts.apis.io/adobe/deprecation/adobe-deprecation-policy.yml
+stated_fields:
+- minimum_notice
+- support_window
+- announcement_channels
+- versioning_scheme
+- breaking_change_definition
+summary_line: 5 quoted statements, read from Adobe's own page on 2026-11-09.
+synthetic: false
+tags:
+- E-Signature
+- Adobe
+- Fortune 1000
+- Analytics
+- Creative Cloud
+- Digital Asset Management
+- Document Services
+- E-Commerce
+- Experience Cloud
+- Generative AI
+- Marketing
+- PDF
+- Work Management
+- Image Generation
+---
